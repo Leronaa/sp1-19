@@ -1,0 +1,80 @@
+{
+  "name": "Pepsiman (Japan)",
+  "system": "psx",
+  "file": "pepsiman-japan.zip",
+  "size": 142132001,
+  "md5": "14b91911113c6a610e559f01173324d6",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pepsiman-japan.zip.part000",
+      "size": 10485760,
+      "md5": "e83a9ef89a4f10124aa96799234e7f1f"
+    },
+    {
+      "name": "pepsiman-japan.zip.part001",
+      "size": 10485760,
+      "md5": "27d570471ede000c0ebada8b1912ad76"
+    },
+    {
+      "name": "pepsiman-japan.zip.part002",
+      "size": 10485760,
+      "md5": "658cfff7ca9daa2d91a7d08446d8b94c"
+    },
+    {
+      "name": "pepsiman-japan.zip.part003",
+      "size": 10485760,
+      "md5": "3d814532d10b9767d12799a480f2e4ee"
+    },
+    {
+      "name": "pepsiman-japan.zip.part004",
+      "size": 10485760,
+      "md5": "62534ee335cd5f7c4423a156eaa00613"
+    },
+    {
+      "name": "pepsiman-japan.zip.part005",
+      "size": 10485760,
+      "md5": "2eedced245da4ec233e09e2ba71ab025"
+    },
+    {
+      "name": "pepsiman-japan.zip.part006",
+      "size": 10485760,
+      "md5": "a9b6134973ffc018e2b7968ccfffce15"
+    },
+    {
+      "name": "pepsiman-japan.zip.part007",
+      "size": 10485760,
+      "md5": "a21478554a67ec898ccfee0d3715c5cc"
+    },
+    {
+      "name": "pepsiman-japan.zip.part008",
+      "size": 10485760,
+      "md5": "18e721f8a78901f4e53023046ba59a6f"
+    },
+    {
+      "name": "pepsiman-japan.zip.part009",
+      "size": 10485760,
+      "md5": "349285cfc985b94a053f83bb297af904"
+    },
+    {
+      "name": "pepsiman-japan.zip.part010",
+      "size": 10485760,
+      "md5": "0ee0ac41f49efb20898bec8ffa12a84e"
+    },
+    {
+      "name": "pepsiman-japan.zip.part011",
+      "size": 10485760,
+      "md5": "366bdc30b3f8f04d2d3f876c9986c04c"
+    },
+    {
+      "name": "pepsiman-japan.zip.part012",
+      "size": 10485760,
+      "md5": "2c76329b08fd5a3c78d536f968f941b2"
+    },
+    {
+      "name": "pepsiman-japan.zip.part013",
+      "size": 5817121,
+      "md5": "5556f6c18fb413a76ce8aadc9993f07f"
+    }
+  ]
+}
